@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Para ti ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family: 'Georgia', serif;
+    text-align:center;
+    color:white;
+}
+
+.container{
+    background:rgba(255,255,255,0.15);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+    box-shadow:0 0 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+iframe{
+    border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Para ti ❤️</h1>
+    <p>Porque cada canción me recuerda a ti...</p>
+
+    <a href="https://youtu.be/WBvMmwTLmD8" target="_blank" 
+style="display:inline-block;
+padding:15px 30px;
+background:white;
+color:#ff4d6d;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+box-shadow:0 0 15px rgba(0,0,0,0.2);">
+💖 Escuchar nuestra canción
+</a>
+
+</div>
+
+</body>
+</html>
